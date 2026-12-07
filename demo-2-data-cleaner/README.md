@@ -26,6 +26,6 @@ Google Apps Script (JavaScript), Google Sheets
 
 ## Before and after
 
-![Before](before.png)
+![Before](before.png.png)
 
-![After](after.png)
+![After](after.png.png)
