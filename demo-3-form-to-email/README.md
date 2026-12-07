@@ -29,8 +29,8 @@ Google Apps Script (JavaScript), Google Sheets, Google Forms, Gmail
 
 The confirmation email:
 
-![Email](email.png)
+![Email](email.png.png)
 
 The responses sheet with the Status column:
 
-![Sheet](sheet.png)
+![Sheet](sheet.png.png)
