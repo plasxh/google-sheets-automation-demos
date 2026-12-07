@@ -24,4 +24,4 @@ Google Apps Script (JavaScript), Google Sheets
 
 ## Result
 
-![Result](screenshot.png)
+![Result](screenshot.png.png)
