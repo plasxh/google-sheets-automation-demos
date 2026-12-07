@@ -28,10 +28,10 @@ Google Apps Script (JavaScript), Google Sheets, Gmail, time-driven triggers
 
 ## Screenshots
 
-The report email:
+The data:
 
-![Email](email.png)
+![Data](demo-5-data.png)
 
 The report log:
 
-![Log](log.png)
+![Log](report-log.png)
