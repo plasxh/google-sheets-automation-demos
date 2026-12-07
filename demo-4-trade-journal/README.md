@@ -28,8 +28,8 @@ Google Apps Script (JavaScript), Google Sheets
 
 The trades sheet:
 
-![Trades](trades.png)
+![Trades](trades.png.png)
 
 The stats sheet with the equity curve:
 
-![Stats](stats.png)
+![Stats](stats.png.png)
